@@ -1,0 +1,10 @@
+{
+  "python": "3.10.12",
+  "platform": "Linux-7.0.0-44-generic-x86_64-with-glibc2.39",
+  "numpy": "2.2.6",
+  "pandas": "2.3.3",
+  "scipy": "1.15.3",
+  "torch": "2.14.1+cpu",
+  "threads": 2,
+  "cpu_count": 8
+}

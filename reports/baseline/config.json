@@ -1,0 +1,63 @@
+{
+  "seed": 42,
+  "split_strategy": "per_user",
+  "train_fraction": 0.7,
+  "validation_fraction": 0.15,
+  "cold_user_fraction": 0.1,
+  "cold_item_fraction": 0.1,
+  "sparse_user_fraction": 0.1,
+  "sparse_history": 5,
+  "relevance_threshold": 4.0,
+  "ks": [
+    5,
+    10,
+    20
+  ],
+  "mf_trials": [
+    {
+      "factors": 16,
+      "lr": 0.03,
+      "regularization": 0.02,
+      "epochs": 30
+    },
+    {
+      "factors": 32,
+      "lr": 0.02,
+      "regularization": 0.05,
+      "epochs": 30
+    },
+    {
+      "factors": 48,
+      "lr": 0.01,
+      "regularization": 0.1,
+      "epochs": 30
+    }
+  ],
+  "cf_trials": [
+    {
+      "neighbors": 20,
+      "shrinkage": 10.0
+    },
+    {
+      "neighbors": 40,
+      "shrinkage": 10.0
+    },
+    {
+      "neighbors": 60,
+      "shrinkage": 30.0
+    }
+  ],
+  "neural": {
+    "factors": 32,
+    "hidden": [
+      64,
+      32
+    ],
+    "lr": 0.002,
+    "weight_decay": 0.0001,
+    "epochs": 25,
+    "batch_size": 2048
+  },
+  "hybrid_weight_step": 0.25,
+  "torch_threads": 2
+}

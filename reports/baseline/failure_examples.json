@@ -1,0 +1,523 @@
+[
+  {
+    "cohort": "warm",
+    "user_id": 1,
+    "ndcg10": 0.0,
+    "recommended_titles": [
+      "The Lego Movie (2014)",
+      "Twelve Tasks of Asterix, The (Les douze travaux d'Ast\u00e9rix) (1976)",
+      "TMNT (Teenage Mutant Ninja Turtles) (2007)",
+      "Sorcerer's Apprentice, The (2010)",
+      "Extreme Days (2001)",
+      "Super Mario Bros. (1993)",
+      "Dragonheart 2: A New Beginning (2000)",
+      "Spy Kids (2001)",
+      "Inspector Gadget (1999)",
+      "Condorman (1981)"
+    ],
+    "relevant_titles": [
+      "Game, The (1997)",
+      "Ghost and Mrs. Muir, The (1947)",
+      "Quiet Man, The (1952)",
+      "Desperado (1995)",
+      "Edward Scissorhands (1990)",
+      "Back to the Future (1985)",
+      "Terminator, The (1984)",
+      "Clockwork Orange, A (1971)",
+      "Mad Max (1979)",
+      "Spaceballs (1987)",
+      "Silence of the Lambs, The (1991)",
+      "Seven (a.k.a. Se7en) (1995)",
+      "Enemy of the State (1998)",
+      "Green Mile, The (1999)",
+      "Schindler's List (1993)",
+      "M*A*S*H (a.k.a. MASH) (1970)",
+      "Platoon (1986)",
+      "Henry V (1989)",
+      "Rob Roy (1995)",
+      "Good Morning, Vietnam (1987)",
+      "Messenger: The Story of Joan of Arc, The (1999)",
+      "Canadian Bacon (1995)",
+      "Tombstone (1993)",
+      "\u00a1Three Amigos! (1986)",
+      "Back to the Future Part III (1990)",
+      "20 Dates (1998)"
+    ]
+  },
+  {
+    "cohort": "unseen_movies",
+    "user_id": 1,
+    "ndcg10": 0.0,
+    "recommended_titles": [
+      "The Lego Movie (2014)",
+      "Twelve Tasks of Asterix, The (Les douze travaux d'Ast\u00e9rix) (1976)",
+      "TMNT (Teenage Mutant Ninja Turtles) (2007)",
+      "Sorcerer's Apprentice, The (2010)",
+      "Extreme Days (2001)",
+      "Super Mario Bros. (1993)",
+      "Dragonheart 2: A New Beginning (2000)",
+      "Spy Kids (2001)",
+      "Inspector Gadget (1999)",
+      "Condorman (1981)"
+    ],
+    "relevant_titles": [
+      "Scream 3 (2000)",
+      "Groundhog Day (1993)",
+      "Pink Floyd: The Wall (1982)"
+    ]
+  },
+  {
+    "cohort": "warm",
+    "user_id": 2,
+    "ndcg10": 0.0,
+    "recommended_titles": [
+      "Bad Boys (1995)",
+      "Last Boy Scout, The (1991)",
+      "Money Train (1995)",
+      "Metro (1997)",
+      "Another 48 Hrs. (1990)",
+      "Wasabi (2001)",
+      "Lethal Weapon (1987)",
+      "Lethal Weapon 2 (1989)",
+      "Blind Swordsman: Zatoichi, The (Zat\u00f4ichi) (2003)",
+      "Lethal Weapon 3 (1992)"
+    ],
+    "relevant_titles": [
+      "Warrior (2011)",
+      "Good Will Hunting (1997)",
+      "Mad Max: Fury Road (2015)",
+      "Town, The (2010)"
+    ]
+  },
+  {
+    "cohort": "warm",
+    "user_id": 4,
+    "ndcg10": 0.0,
+    "recommended_titles": [
+      "Mrs. Doubtfire (1993)",
+      "Royal Tenenbaums, The (2001)",
+      "Thank You for Smoking (2006)",
+      "Intouchables (2011)",
+      "Grand Budapest Hotel, The (2014)",
+      "American Graffiti (1973)",
+      "Network (1976)",
+      "Man on the Moon (1999)",
+      "Madness of King George, The (1994)",
+      "That Thing You Do! (1996)"
+    ],
+    "relevant_titles": [
+      "Hairspray (1988)",
+      "Commitments, The (1991)",
+      "Innerspace (1987)",
+      "Jerk, The (1979)",
+      "Pajama Game, The (1957)",
+      "Truth About Cats & Dogs, The (1996)",
+      "Romancing the Stone (1984)",
+      "Spaceballs (1987)",
+      "No Man's Land (2001)",
+      "Devil's Backbone, The (Espinazo del diablo, El) (2001)",
+      "Divided We Fall (Mus\u00edme si pom\u00e1hat) (2000)",
+      "Harry Potter and the Sorcerer's Stone (a.k.a. Harry Potter and the Philosopher's Stone) (2001)",
+      "Bridget Jones's Diary (2001)"
+    ]
+  },
+  {
+    "cohort": "warm",
+    "user_id": 5,
+    "ndcg10": 0.0,
+    "recommended_titles": [
+      "Millions (2004)",
+      "Inside Out (2015)",
+      "Sandlot, The (1993)",
+      "Wide Awake (1998)",
+      "Ice Princess (2005)",
+      "Go Figure (2005)",
+      "Pollyanna (1960)",
+      "Jack Frost (1998)",
+      "Secondhand Lions (2003)",
+      "Beethoven (1992)"
+    ],
+    "relevant_titles": [
+      "Once Were Warriors (1994)",
+      "In the Name of the Father (1993)",
+      "Heavenly Creatures (1994)",
+      "In the Line of Fire (1993)"
+    ]
+  },
+  {
+    "cohort": "warm",
+    "user_id": 6,
+    "ndcg10": 0.0,
+    "recommended_titles": [
+      "Stunt Man, The (1980)",
+      "What Happened Was... (1994)",
+      "Rules of Attraction, The (2002)",
+      "Casanova (2005)",
+      "Love Exposure (Ai No Mukidashi) (2008)",
+      "Shakespeare in Love (1998)",
+      "Graduate, The (1967)",
+      "As Good as It Gets (1997)",
+      "Lost in Translation (2003)",
+      "Love Actually (2003)"
+    ],
+    "relevant_titles": [
+      "White Squall (1996)",
+      "Angus (1995)",
+      "Bushwhacked (1995)",
+      "Foxfire (1996)",
+      "Wild Bill (1995)",
+      "Last Man Standing (1996)",
+      "Spitfire Grill, The (1996)",
+      "Glimmer Man, The (1996)",
+      "Aladdin and the King of Thieves (1996)",
+      "Chamber, The (1996)",
+      "Ghost and the Darkness, The (1996)",
+      "Michael Collins (1996)",
+      "Sleepers (1996)",
+      "Independence Day (a.k.a. ID4) (1996)"
+    ]
+  },
+  {
+    "cohort": "unseen_movies",
+    "user_id": 6,
+    "ndcg10": 0.0,
+    "recommended_titles": [
+      "Stunt Man, The (1980)",
+      "What Happened Was... (1994)",
+      "Rules of Attraction, The (2002)",
+      "Casanova (2005)",
+      "Love Exposure (Ai No Mukidashi) (2008)",
+      "Shakespeare in Love (1998)",
+      "Graduate, The (1967)",
+      "As Good as It Gets (1997)",
+      "Lost in Translation (2003)",
+      "Love Actually (2003)"
+    ],
+    "relevant_titles": [
+      "First Wives Club, The (1996)",
+      "Candidate, The (1972)",
+      "Fly Away Home (1996)"
+    ]
+  },
+  {
+    "cohort": "unseen_movies",
+    "user_id": 7,
+    "ndcg10": 0.0,
+    "recommended_titles": [
+      "Children of Men (2006)",
+      "The Hunger Games (2012)",
+      "Day After Tomorrow, The (2004)",
+      "Jurassic World (2015)",
+      "Sound of Thunder, A (2005)",
+      "Jumper (2008)",
+      "Jurassic World: Fallen Kingdom (2018)",
+      "Aelita: The Queen of Mars (Aelita) (1924)",
+      "Who Am I? (Wo shi shei) (1998)",
+      "THX 1138 (1971)"
+    ],
+    "relevant_titles": [
+      "Producers, The (2005)"
+    ]
+  },
+  {
+    "cohort": "unseen_movies",
+    "user_id": 10,
+    "ndcg10": 0.0,
+    "recommended_titles": [
+      "Casanova (2005)",
+      "Shakespeare in Love (1998)",
+      "Lost in Translation (2003)",
+      "American President, The (1995)",
+      "Sleepless in Seattle (1993)",
+      "(500) Days of Summer (2009)",
+      "Postman, The (Postino, Il) (1994)",
+      "Philadelphia Story, The (1940)",
+      "Chasing Amy (1997)",
+      "Manhattan (1979)"
+    ],
+    "relevant_titles": [
+      "Something's Gotta Give (2003)"
+    ]
+  },
+  {
+    "cohort": "sparse",
+    "user_id": 11,
+    "ndcg10": 0.0,
+    "recommended_titles": [
+      "Kick-Ass (2010)",
+      "Naked Gun 33 1/3: The Final Insult (1994)",
+      "Charlie's Angels (2000)",
+      "Kung Fu Hustle (Gong fu) (2004)",
+      "Talladega Nights: The Ballad of Ricky Bobby (2006)",
+      "Red (2010)",
+      "Shaolin Soccer (Siu lam juk kau) (2001)",
+      "Mexican, The (2001)",
+      "Rush Hour 2 (2001)",
+      "Other Guys, The (2010)"
+    ],
+    "relevant_titles": [
+      "Shawshank Redemption, The (1994)",
+      "Silence of the Lambs, The (1991)",
+      "Amistad (1997)",
+      "Good Will Hunting (1997)",
+      "Dead Man Walking (1995)",
+      "Sling Blade (1996)",
+      "Contact (1997)",
+      "There's Something About Mary (1998)"
+    ]
+  },
+  {
+    "cohort": "unseen_movies",
+    "user_id": 16,
+    "ndcg10": 0.0,
+    "recommended_titles": [
+      "Bad Boys (1995)",
+      "Last Boy Scout, The (1991)",
+      "Money Train (1995)",
+      "Metro (1997)",
+      "Another 48 Hrs. (1990)",
+      "Wasabi (2001)",
+      "Dragonheart 2: A New Beginning (2000)",
+      "Bronson (2009)",
+      "Protector, The (1985)",
+      "Hunting Party, The (2007)"
+    ],
+    "relevant_titles": [
+      "Alien (1979)"
+    ]
+  },
+  {
+    "cohort": "new_users",
+    "user_id": 27,
+    "ndcg10": 0.0,
+    "recommended_titles": [
+      "Shawshank Redemption, The (1994)",
+      "Forrest Gump (1994)",
+      "Pulp Fiction (1994)",
+      "Silence of the Lambs, The (1991)",
+      "Matrix, The (1999)",
+      "Star Wars: Episode IV - A New Hope (1977)",
+      "Star Wars: Episode V - The Empire Strikes Back (1980)",
+      "Braveheart (1995)",
+      "Fight Club (1999)",
+      "Schindler's List (1993)"
+    ],
+    "relevant_titles": [
+      "Princess Bride, The (1987)",
+      "Raiders of the Lost Ark (Indiana Jones and the Raiders of the Lost Ark) (1981)",
+      "Midnight Run (1988)",
+      "Top Gun (1986)",
+      "Indiana Jones and the Temple of Doom (1984)",
+      "Romancing the Stone (1984)",
+      "Deep Impact (1998)",
+      "Rocketeer, The (1991)",
+      "Gods Must Be Crazy II, The (1989)",
+      "Gods Must Be Crazy, The (1980)",
+      "Maltese Falcon, The (1941)",
+      "Back to the Future (1985)",
+      "Cocoon (1985)",
+      "Star Wars: Episode I - The Phantom Menace (1999)"
+    ]
+  },
+  {
+    "cohort": "new_users",
+    "user_id": 38,
+    "ndcg10": 0.0,
+    "recommended_titles": [
+      "Shawshank Redemption, The (1994)",
+      "Forrest Gump (1994)",
+      "Pulp Fiction (1994)",
+      "Silence of the Lambs, The (1991)",
+      "Matrix, The (1999)",
+      "Star Wars: Episode IV - A New Hope (1977)",
+      "Star Wars: Episode V - The Empire Strikes Back (1980)",
+      "Braveheart (1995)",
+      "Fight Club (1999)",
+      "Schindler's List (1993)"
+    ],
+    "relevant_titles": [
+      "Much Ado About Nothing (1993)",
+      "Hoop Dreams (1994)",
+      "River Wild, The (1994)"
+    ]
+  },
+  {
+    "cohort": "new_users",
+    "user_id": 41,
+    "ndcg10": 0.0,
+    "recommended_titles": [
+      "Shawshank Redemption, The (1994)",
+      "Forrest Gump (1994)",
+      "Pulp Fiction (1994)",
+      "Silence of the Lambs, The (1991)",
+      "Matrix, The (1999)",
+      "Star Wars: Episode IV - A New Hope (1977)",
+      "Star Wars: Episode V - The Empire Strikes Back (1980)",
+      "Braveheart (1995)",
+      "Fight Club (1999)",
+      "Schindler's List (1993)"
+    ],
+    "relevant_titles": [
+      "Cast Away (2000)",
+      "50 First Dates (2004)",
+      "Donnie Darko (2001)",
+      "Wild Tales (2014)",
+      "Prisoners (2013)",
+      "Rosemary's Baby (1968)",
+      "No Country for Old Men (2007)",
+      "Coraline (2009)",
+      "Along Came Polly (2004)",
+      "Eyes Wide Shut (1999)",
+      "Bruce Almighty (2003)",
+      "O Brother, Where Art Thou? (2000)",
+      "Bedazzled (2000)",
+      "Four Weddings and a Funeral (1994)",
+      "Duplex (2003)",
+      "Anger Management (2003)"
+    ]
+  },
+  {
+    "cohort": "new_users",
+    "user_id": 48,
+    "ndcg10": 0.0,
+    "recommended_titles": [
+      "Shawshank Redemption, The (1994)",
+      "Forrest Gump (1994)",
+      "Pulp Fiction (1994)",
+      "Silence of the Lambs, The (1991)",
+      "Matrix, The (1999)",
+      "Star Wars: Episode IV - A New Hope (1977)",
+      "Star Wars: Episode V - The Empire Strikes Back (1980)",
+      "Braveheart (1995)",
+      "Fight Club (1999)",
+      "Schindler's List (1993)"
+    ],
+    "relevant_titles": [
+      "Spider-Man (2002)",
+      "Spider-Man 2 (2004)",
+      "Treasure Planet (2002)",
+      "Chronicles of Riddick, The (2004)"
+    ]
+  },
+  {
+    "cohort": "new_users",
+    "user_id": 50,
+    "ndcg10": 0.0,
+    "recommended_titles": [
+      "Shawshank Redemption, The (1994)",
+      "Forrest Gump (1994)",
+      "Pulp Fiction (1994)",
+      "Silence of the Lambs, The (1991)",
+      "Matrix, The (1999)",
+      "Star Wars: Episode IV - A New Hope (1977)",
+      "Star Wars: Episode V - The Empire Strikes Back (1980)",
+      "Braveheart (1995)",
+      "Fight Club (1999)",
+      "Schindler's List (1993)"
+    ],
+    "relevant_titles": [
+      "Shining, The (1980)",
+      "Brazil (1985)",
+      "Seven Samurai (Shichinin no samurai) (1954)",
+      "Taxi Driver (1976)",
+      "8 1/2 (8\u00bd) (1963)"
+    ]
+  },
+  {
+    "cohort": "sparse",
+    "user_id": 52,
+    "ndcg10": 0.0,
+    "recommended_titles": [
+      "Courage Under Fire (1996)",
+      "Rob Roy (1995)",
+      "Henry V (1989)",
+      "Pearl Harbor (2001)",
+      "Spartacus (1960)",
+      "Flying Tigers (1942)",
+      "Sands of Iwo Jima (1949)",
+      "Kingdom of Heaven (2005)",
+      "Mis\u00e9rables, Les (1998)",
+      "And Starring Pancho Villa as Himself (2003)"
+    ],
+    "relevant_titles": [
+      "Sunshine (2007)",
+      "Syriana (2005)",
+      "Planet Terror (2007)",
+      "Crank (2006)",
+      "Idiocracy (2006)",
+      "Frost/Nixon (2008)",
+      "Blades of Glory (2007)",
+      "Shoot 'Em Up (2007)",
+      "Body of Lies (2008)",
+      "Kingdom, The (2007)",
+      "Rocky Balboa (2006)",
+      "Smokin' Aces (2006)",
+      "Weather Man, The (2005)"
+    ]
+  },
+  {
+    "cohort": "sparse",
+    "user_id": 71,
+    "ndcg10": 0.0,
+    "recommended_titles": [
+      "Gladiator (2000)",
+      "Seven Samurai (Shichinin no samurai) (1954)",
+      "Ben-Hur (1959)",
+      "Hero (Ying xiong) (2002)",
+      "Into the Wild (2007)",
+      "Man in the Iron Mask, The (1998)",
+      "Once Upon a Time in China (Wong Fei Hung) (1991)",
+      "Sanjuro (Tsubaki Sanj\u00fbr\u00f4) (1962)",
+      "Shaolin Temple (Shao Lin si) (1976)",
+      "All Is Lost (2013)"
+    ],
+    "relevant_titles": [
+      "Die Hard (1988)",
+      "Die Hard 2 (1990)",
+      "Terminator, The (1984)"
+    ]
+  },
+  {
+    "cohort": "sparse",
+    "user_id": 76,
+    "ndcg10": 0.0,
+    "recommended_titles": [
+      "Rear Window (1954)",
+      "Old Boy (2003)",
+      "Just Cause (1995)",
+      "True Crime (1996)",
+      "Secret Window (2004)",
+      "Underneath (1995)",
+      "Saboteur (1942)",
+      "Pacific Heights (1990)",
+      "Eyes of Laura Mars (1978)",
+      "Jennifer 8 (1992)"
+    ],
+    "relevant_titles": [
+      "Happiness (1998)",
+      "Thank You for Smoking (2006)"
+    ]
+  },
+  {
+    "cohort": "sparse",
+    "user_id": 77,
+    "ndcg10": 0.0,
+    "recommended_titles": [
+      "Helen of Troy (2003)",
+      "Musketeer, The (2001)",
+      "Three Musketeers, The (1948)",
+      "Eight Below (2006)",
+      "King Solomon's Mines (1937)",
+      "Mars Needs Moms (2011)",
+      "Getaway, The (1994)",
+      "Adventures of Robin Hood, The (1938)",
+      "Cutthroat Island (1995)",
+      "Captain Blood (1935)"
+    ],
+    "relevant_titles": [
+      "Interstellar (2014)",
+      "Star Wars: Episode II - Attack of the Clones (2002)",
+      "Spider-Man 2 (2004)"
+    ]
+  }
+]

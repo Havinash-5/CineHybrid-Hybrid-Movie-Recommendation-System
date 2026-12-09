@@ -1,0 +1,50 @@
+{
+  "user_id": null,
+  "requested_model": "hybrid",
+  "model_used": "content",
+  "strategy": "onboarding_preferences",
+  "requested_k": 5,
+  "returned_k": 5,
+  "recommendations": [
+    {
+      "rank": 1,
+      "movie_id": 6350,
+      "title": "Laputa: Castle in the Sky (Tenk\u00fb no shiro Rapyuta) (1986)",
+      "genres": "Action|Adventure|Animation|Children|Fantasy|Sci-Fi",
+      "score": 0.937798,
+      "model": "content"
+    },
+    {
+      "rank": 2,
+      "movie_id": 26590,
+      "title": "G.I. Joe: The Movie (1987)",
+      "genres": "Action|Adventure|Animation|Children|Fantasy|Sci-Fi",
+      "score": 0.937798,
+      "model": "content"
+    },
+    {
+      "rank": 3,
+      "movie_id": 27155,
+      "title": "Batman/Superman Movie, The (1998)",
+      "genres": "Action|Adventure|Animation|Children|Fantasy|Sci-Fi",
+      "score": 0.937798,
+      "model": "content"
+    },
+    {
+      "rank": 4,
+      "movie_id": 673,
+      "title": "Space Jam (1996)",
+      "genres": "Adventure|Animation|Children|Comedy|Fantasy|Sci-Fi",
+      "score": 0.916534,
+      "model": "content"
+    },
+    {
+      "rank": 5,
+      "movie_id": 130520,
+      "title": "Home (2015)",
+      "genres": "Adventure|Animation|Children|Comedy|Fantasy|Sci-Fi",
+      "score": 0.916534,
+      "model": "content"
+    }
+  ]
+}

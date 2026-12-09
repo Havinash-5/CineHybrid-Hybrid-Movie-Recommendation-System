@@ -1,0 +1,52 @@
+{
+  "user_cf": {
+    "mode": "user",
+    "neighbors": 60,
+    "shrinkage": 30.0
+  },
+  "item_cf": {
+    "mode": "item",
+    "neighbors": 60,
+    "shrinkage": 30.0
+  },
+  "mf": {
+    "factors": 32,
+    "lr": 0.02,
+    "regularization": 0.05,
+    "epochs": 30,
+    "seed": 42
+  },
+  "neural": {
+    "factors": 32,
+    "hidden": [
+      64,
+      32
+    ],
+    "lr": 0.002,
+    "weight_decay": 0.0001,
+    "epochs": 25,
+    "batch_size": 2048,
+    "seed": 42
+  },
+  "hybrid_weights": [
+    1.0,
+    0.0,
+    0.0
+  ],
+  "ablation_weights": [
+    1.0,
+    0.0,
+    0.0
+  ],
+  "training_seconds": {
+    "popularity": 0.0021510470000976056,
+    "content": 0.026166345999968144,
+    "user_cf": 0.040190736999988985,
+    "item_cf": 0.6792014400000426,
+    "mf": 2.7462901229999943,
+    "neural": 3.1924545890000218,
+    "hybrid": 15.067860127000017,
+    "hybrid_without_neural": 5.349945004999995
+  },
+  "total_seconds": 77.70221533799997
+}

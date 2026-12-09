@@ -1,0 +1,50 @@
+{
+  "user_id": 1,
+  "requested_model": "hybrid",
+  "model_used": "hybrid",
+  "strategy": "existing_user",
+  "requested_k": 5,
+  "returned_k": 5,
+  "recommendations": [
+    {
+      "rank": 1,
+      "movie_id": 108932,
+      "title": "The Lego Movie (2014)",
+      "genres": "Action|Adventure|Animation|Children|Comedy|Fantasy",
+      "score": 1.0,
+      "model": "hybrid"
+    },
+    {
+      "rank": 2,
+      "movie_id": 26340,
+      "title": "Twelve Tasks of Asterix, The (Les douze travaux d'Ast\u00e9rix) (1976)",
+      "genres": "Action|Adventure|Animation|Children|Comedy|Fantasy",
+      "score": 0.999842,
+      "model": "hybrid"
+    },
+    {
+      "rank": 3,
+      "movie_id": 51939,
+      "title": "TMNT (Teenage Mutant Ninja Turtles) (2007)",
+      "genres": "Action|Adventure|Animation|Children|Comedy|Fantasy",
+      "score": 0.999842,
+      "model": "hybrid"
+    },
+    {
+      "rank": 4,
+      "movie_id": 79139,
+      "title": "Sorcerer's Apprentice, The (2010)",
+      "genres": "Action|Adventure|Children|Comedy|Fantasy",
+      "score": 0.999685,
+      "model": "hybrid"
+    },
+    {
+      "rank": 5,
+      "movie_id": 4818,
+      "title": "Extreme Days (2001)",
+      "genres": "Action|Adventure|Comedy|Drama",
+      "score": 0.999579,
+      "model": "hybrid"
+    }
+  ]
+}

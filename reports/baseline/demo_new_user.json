@@ -1,0 +1,50 @@
+{
+  "user_id": null,
+  "requested_model": "hybrid",
+  "model_used": "content",
+  "strategy": "onboarding_preferences",
+  "requested_k": 5,
+  "returned_k": 5,
+  "recommendations": [
+    {
+      "rank": 1,
+      "movie_id": 76251,
+      "title": "Kick-Ass (2010)",
+      "genres": "Action|Comedy",
+      "score": 1.0,
+      "model": "content"
+    },
+    {
+      "rank": 2,
+      "movie_id": 370,
+      "title": "Naked Gun 33 1/3: The Final Insult (1994)",
+      "genres": "Action|Comedy",
+      "score": 1.0,
+      "model": "content"
+    },
+    {
+      "rank": 3,
+      "movie_id": 3977,
+      "title": "Charlie's Angels (2000)",
+      "genres": "Action|Comedy",
+      "score": 1.0,
+      "model": "content"
+    },
+    {
+      "rank": 4,
+      "movie_id": 31878,
+      "title": "Kung Fu Hustle (Gong fu) (2004)",
+      "genres": "Action|Comedy",
+      "score": 1.0,
+      "model": "content"
+    },
+    {
+      "rank": 5,
+      "movie_id": 46970,
+      "title": "Talladega Nights: The Ballad of Ricky Bobby (2006)",
+      "genres": "Action|Comedy",
+      "score": 1.0,
+      "model": "content"
+    }
+  ]
+}

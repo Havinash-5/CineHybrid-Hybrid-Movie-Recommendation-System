@@ -1,0 +1,7 @@
+# CPU PyTorch: install from https://download.pytorch.org/whl/cpu first.
+numpy==2.2.6
+pandas==2.3.3
+scipy==1.15.3
+matplotlib==3.10.8
+torch==2.14.1
+pytest==9.2.0
